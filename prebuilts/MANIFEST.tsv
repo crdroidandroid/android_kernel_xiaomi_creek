@@ -1,0 +1,4 @@
+# module	sha256	size	vermagic	module_layout	why_it_is_a_blob
+# (empty) every module the device loads is built from source in src/.
+# The full 363-module set boots; see README.md.
+# This directory is kept only for the index file; there are no binaries here.
